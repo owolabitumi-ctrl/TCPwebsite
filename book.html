@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book an Appointment — The Curl Project, Inc.</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <style>
+    .book-layout{display:grid;grid-template-columns:1fr 1.4fr;gap:72px;align-items:start}
+    .book-sidebar{position:sticky;top:calc(var(--nav-h) + 32px)}
+    .info-card{background:var(--white);border-radius:20px;padding:32px;box-shadow:var(--sh);margin-bottom:20px}
+    .info-card h4{color:var(--brown);margin-bottom:14px;display:flex;align-items:center;gap:10px;font-size:1rem}
+    .info-card h4 svg{width:20px;height:20px;color:var(--gold);flex-shrink:0}
+    .step{display:flex;align-items:flex-start;gap:14px;margin-bottom:16px}
+    .step-n{width:34px;height:34px;border-radius:50%;background:var(--gold);color:var(--brown);font-weight:800;font-size:.82rem;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+    .step p{font-size:.9rem;margin:0}
+    .check-list{display:flex;flex-direction:column;gap:10px}
+    .check-list li{display:flex;align-items:flex-start;gap:9px;font-size:.9rem;color:var(--charcoal-mid)}
+    .check-list li::before{content:'✓';color:var(--gold);font-weight:900;flex-shrink:0}
+    .signature-field{
+      border:2px solid var(--cream-dark);border-radius:16px;
+      padding:20px 22px;background:var(--white);
+      font-family:'Playfair Display',serif;font-size:1.1rem;
+      font-style:italic;color:var(--brown);
+      width:100%;outline:none;
+      transition:border-color .3s ease
+    }
+    .signature-field:focus{border-color:var(--gold)}
+    .signature-field::placeholder{font-style:italic;color:rgba(75,54,33,.35);font-size:1rem}
+    @media(max-width:900px){.book-layout{grid-template-columns:1fr}.book-sidebar{position:static}}
+  </style>
+</head>
+<body>
+
+  <nav class="nav scrolled" id="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <img src="new%20media/logo.png" alt="The Curl Project, Inc. logo">
+        <div class="nav-logo-text">The Curl<br>Project</div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="about.html">About</a></li>
+        <li><a href="volunteer.html">Join Our Team</a></li>
+        <li><a href="sponsor.html">Sponsor</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <a href="book.html" class="btn btn-gold nav-cta active">Book Now</a>
+      <div class="nav-burger" id="burger"><span></span><span></span><span></span></div>
+    </div>
+  </nav>
+  <div class="nav-mob" id="navMob">
+    <a href="about.html">About</a><a href="volunteer.html">Join Our Team</a>
+    <a href="sponsor.html">Sponsor</a><a href="contact.html">Contact</a>
+    <a href="book.html" class="btn btn-gold">Book an Appointment</a>
+  </div>
+
+  <div class="page-hero" style="background:linear-gradient(135deg,var(--terra) 0%,var(--brown) 100%)">
+    <div class="container">
+      <div class="page-sys">
+        <span>TCP // ARCHIVE</span><span class="sep">//</span>
+        <span>DOC-005</span><span class="sep">//</span>
+        <span>APPOINTMENT REQUEST</span>
+      </div>
+      <p class="overline">It Is Free. Always.</p>
+      <h1>Book an Appointment</h1>
+      <p class="lead">Reserve a complimentary natural hair styling session for your child, delivered right to your home. No cost, no catch, just love and great hair.</p>
+    </div>
+  </div>
+
+  <div class="sys-band" aria-hidden="true">
+    <div class="sys-band-inner">
+      <span>Book an Appointment</span><span class="sep">//</span>
+      <span>The Curl Project, Inc.</span><span class="sep">//</span>
+      <span>Ages 5 to 13</span><span class="sep">//</span>
+      <span>Metro Atlanta</span><span class="sep">//</span>
+      <span>At Your Home</span><span class="sep">//</span>
+      <span>Always Free</span>
+    </div>
+  </div>
+
+  <section class="form-section" style="background:var(--cream);padding:80px 0 100px">
+    <div class="container">
+      <div class="book-layout">
+
+        <!-- Sidebar -->
+        <div class="book-sidebar">
+          <div class="ref-label" style="margin-bottom:28px">REF: 01 — HOW IT WORKS</div>
+
+          <div class="info-card">
+            <h4>
+              <svg viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.5"/><path d="M10 6V10L13 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              How It Works
+            </h4>
+            <div class="step"><div class="step-n">1</div><p>Submit the form and we will pair you with a vetted stylist nearest to your location within 48 hours.</p></div>
+            <div class="step"><div class="step-n">2</div><p>Your stylist comes directly to your home at a scheduled time that works for your family.</p></div>
+            <div class="step"><div class="step-n">3</div><p>Please have your child's hair freshly washed and fully detangled before the stylist arrives.</p></div>
+            <div class="step" style="margin-bottom:0"><div class="step-n">4</div><p>Your child receives a full styling session and personalized hair care education, all in the comfort of your home.</p></div>
+          </div>
+
+          <div class="info-card">
+            <h4>
+              <svg viewBox="0 0 20 20" fill="none"><path d="M3 5H17M3 10H17M3 15H11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              What Is Included
+            </h4>
+            <ul class="check-list">
+              <li>Full natural hair styling session at your home</li>
+              <li>Personalized hair type assessment</li>
+              <li>At home care recommendations</li>
+              <li>Product guidance for their texture</li>
+              <li>Confidence affirming experience</li>
+              <li>100% free, no hidden fees ever</li>
+            </ul>
+          </div>
+
+          <div class="info-card" style="background:var(--brown);box-shadow:none">
+            <h4 style="color:var(--gold)">
+              <svg viewBox="0 0 20 20" fill="none"><path d="M10 2C7 2 5 5 5 7.5C5 10 7 13 10 16C13 13 15 10 15 7.5C15 5 13 2 10 2Z" stroke="currentColor" stroke-width="1.5"/></svg>
+              Who Qualifies
+            </h4>
+            <ul class="check-list">
+              <li style="color:rgba(255,255,255,.8)">Black children ages 5 to 13</li>
+              <li style="color:rgba(255,255,255,.8)">Based in Metro Atlanta, Georgia</li>
+              <li style="color:rgba(255,255,255,.8)">Any curl pattern or texture</li>
+              <li style="color:rgba(255,255,255,.8)">Any family background or income</li>
+            </ul>
+          </div>
+
+          <div class="info-card" style="background:var(--gold-pale);border:2px solid var(--gold);box-shadow:none">
+            <h4 style="color:var(--brown)">
+              <svg viewBox="0 0 20 20" fill="none"><path d="M10 2C7 2 5 5 5 7.5C5 10 7 13 10 16C13 13 15 10 15 7.5C15 5 13 2 10 2Z" stroke="currentColor" stroke-width="1.5"/></svg>
+              Before the Appointment
+            </h4>
+            <p style="font-size:.88rem;color:var(--charcoal-mid)">Hair must be <strong style="color:var(--brown)">freshly washed and fully detangled</strong> before the stylist arrives. This ensures the best results and a smooth, enjoyable session for your child.</p>
+          </div>
+
+          <div class="info-card" style="background:var(--brown);box-shadow:none">
+            <h4 style="color:var(--gold)">
+              <svg viewBox="0 0 20 20" fill="none"><path d="M10 3L13 8H17L14 12L15 17L10 14L5 17L6 12L3 12L7 8L10 3Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+              Natural Hair Only
+            </h4>
+            <p style="font-size:.88rem;color:rgba(255,255,255,.85)">The Curl Project, Inc. works exclusively with <strong style="color:var(--gold)">natural hair</strong>. We do not use extensions of any kind. Our mission is to build genuine confidence in the hair your child was born with.</p>
+          </div>
+        </div>
+
+        <!-- Form -->
+        <div class="fade-up">
+          <div class="ref-label">REF: 02 — REQUEST A SESSION</div>
+          <p class="overline">Request a Session</p>
+          <h2 style="margin:12px 0 16px">Tell Us About Your Child</h2>
+          <p style="margin-bottom:36px">Fill out the form and we will follow up within 48 hours to confirm your appointment and connect you with your stylist.</p>
+
+          <div style="background:var(--gold);border-radius:16px;padding:20px 24px;margin-bottom:32px;display:flex;align-items:center;gap:14px">
+            <span style="font-size:1.4rem">💛</span>
+            <p style="color:var(--brown);font-weight:700;font-size:.95rem;margin:0">All sessions are completely <u>free of charge</u>. We will never ask for payment.</p>
+          </div>
+
+          <form class="tcp-form">
+            <p class="overline" style="margin-bottom:18px;font-size:.65rem">Parent or Guardian Information</p>
+            <div class="form-row">
+              <div class="form-group"><label>First Name *</label><input type="text" name="parent_first" required placeholder="Your first name"></div>
+              <div class="form-group"><label>Last Name *</label><input type="text" name="parent_last" required placeholder="Your last name"></div>
+            </div>
+            <div class="form-row">
+              <div class="form-group"><label>Email *</label><input type="email" name="email" required placeholder="your@email.com"></div>
+              <div class="form-group"><label>Phone *</label><input type="tel" name="phone" required placeholder="(404) 000-0000"></div>
+            </div>
+            <div class="form-group"><label>Home Address *</label><input type="text" name="address" required placeholder="Street address, city, zip (this is where the stylist will come to you)"></div>
+            <div class="form-group"><label>Neighborhood or Area *</label><input type="text" name="neighborhood" required placeholder="e.g. Southwest Atlanta, Decatur, Stone Mountain"></div>
+
+            <hr class="divider" style="margin:28px 0">
+            <p class="overline" style="margin-bottom:18px;font-size:.65rem">Child Information</p>
+
+            <div class="form-row">
+              <div class="form-group"><label>Child's First Name *</label><input type="text" name="child_name" required placeholder="Child's first name"></div>
+              <div class="form-group">
+                <label>Child's Age *</label>
+                <select name="child_age" required>
+                  <option value="" disabled selected>Select age</option>
+                  <option>5</option><option>6</option><option>7</option><option>8</option>
+                  <option>9</option><option>10</option><option>11</option><option>12</option><option>13</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Hair Texture (if known)</label>
+              <select name="hair_texture">
+                <option value="" disabled selected>Select texture type</option>
+                <option>3A: Loose, defined curls</option>
+                <option>3B: Springy, tight curls</option>
+                <option>3C: Tight corkscrews</option>
+                <option>4A: Soft, defined coils</option>
+                <option>4B: Z shaped pattern</option>
+                <option>4C: Very tight coils</option>
+                <option>Not sure (we will assess at the session)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Preferred Style (optional)</label>
+              <select name="preferred_style">
+                <option value="" disabled selected>Any preference?</option>
+                <option>Box braids</option>
+                <option>Cornrows and feed in braids</option>
+                <option>Two strand twists</option>
+                <option>Wash and go natural styling</option>
+                <option>Stylist's choice. I trust the team!</option>
+              </select>
+            </div>
+            <div class="form-group"><label>Preferred Date or Time Range</label><input type="text" name="preferred_date" placeholder="e.g. Weekends in July, weekday mornings, anytime in August"></div>
+            <div class="form-group"><label>Anything else we should know?</label><textarea name="notes" placeholder="Allergies, sensory sensitivities, previous hair experiences, questions, or anything else helpful..."></textarea></div>
+
+            <hr class="divider" style="margin:28px 0">
+
+            <!-- Signature consent -->
+            <div class="form-group">
+              <label>Signature and Consent *</label>
+              <div style="background:var(--cream);border-radius:16px;padding:24px;margin-bottom:16px;border:1.5px solid var(--cream-dark)">
+                <p style="font-size:.88rem;color:var(--charcoal-mid);line-height:1.8;margin-bottom:0">
+                  By signing below, I confirm that all information provided in this form is accurate and complete. I understand that The Curl Project, Inc. will pair my child with a vetted stylist nearest to my location, and that the session will take place at my home at no cost to me. I consent to photos and videos being taken during the appointment for use by The Curl Project, Inc. for community documentation and promotional purposes.
+                </p>
+              </div>
+              <label style="font-size:.8rem;font-weight:700;color:var(--brown);text-transform:none;letter-spacing:0;margin-bottom:8px;display:block">Type your full legal name to sign *</label>
+              <input type="text" name="signature" required class="signature-field" placeholder="Your full name (e.g. Jane Doe)">
+              <p style="font-size:.78rem;color:var(--charcoal-mid);margin-top:8px">Typing your name serves as your digital signature and confirms your agreement to the above.</p>
+            </div>
+
+            <button type="submit" class="btn btn-gold" style="width:100%;padding:20px;font-size:1rem;color:var(--brown)">Submit Appointment Request</button>
+            <p class="form-note" style="text-align:center;margin-top:14px">We will respond within 48 hours. Questions? <a href="contact.html" style="color:var(--gold);font-weight:700">Contact us</a></p>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="foot-grid">
+        <div class="foot-brand">
+          <div style="display:flex;align-items:center;gap:12px;margin-bottom:4px"><img src="new%20media/logo.png" alt="Logo" style="width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.1)"><div class="nav-logo-text">The Curl Project, Inc.</div></div>
+          <p>Free natural hair styling and education for Black children ages 5 to 13 throughout Metro Atlanta.</p>
+        </div>
+        <div class="foot-col"><h5>Organization</h5><ul><li><a href="about.html">About Us</a></li><li><a href="about.html#mission">Our Mission</a></li><li><a href="about.html#tumi">Meet Tumi</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+        <div class="foot-col"><h5>Get Involved</h5><ul><li><a href="book.html">Book an Appointment</a></li><li><a href="volunteer.html">Join Our Team</a></li><li><a href="sponsor.html">Sponsor Us</a></li></ul></div>
+        <div class="foot-col"><h5>Connect</h5><ul><li><a href="https://www.instagram.com/the.curlproject" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.tiktok.com/@the.curlproject" target="_blank" rel="noopener">TikTok</a></li><li><a href="mailto:owolabitumi@gmail.com">owolabitumi@gmail.com</a></li></ul></div>
+      </div>
+      <div class="foot-bottom"><p>© 2025 The Curl Project, Inc. · All rights reserved · Atlanta, Georgia</p><p>501(c)(3) Nonprofit Organization</p></div>
+    </div>
+  </footer>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

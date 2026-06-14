@@ -1,0 +1,13 @@
+# Large video files (too large for GitHub)
+assets/media/TCPdeckvid.mp4
+assets/media/hero-video.mov
+assets/media/session-3.mov
+
+# System files
+.DS_Store
+assets/.DS_Store
+.claude/
+"Tumis Stuff 11.18.38 PM/"
+The Curl.pdf
+trialtcpweb.html
+nowweb.html

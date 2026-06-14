@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <style>@import url('https://fonts.googleapis.com/css2?family=Fredoka+One&amp;display=swap');</style>
+    <filter id="afro" x="-18%" y="-18%" width="136%" height="136%">
+      <feTurbulence type="turbulence" baseFrequency="0.038" numOctaves="5" seed="7" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="13" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </defs>
+
+  <!-- Afro circle with rough natural-hair edges -->
+  <circle cx="200" cy="200" r="157" fill="#160C0A" filter="url(#afro)"/>
+  <circle cx="200" cy="200" r="143" fill="#160C0A"/>
+
+  <!-- ─── LEFT FACE — profile facing left ───
+       Profile edge runs down the LEFT side; note the nose tip
+       protrudes far left at ~x=112 before pulling back inward. -->
+  <path fill="#7C5420" d="
+    M 182,204
+    C 172,202 155,210 148,220
+    C 143,227 140,234 144,242
+    C 148,250 146,257 115,270
+    C 108,278 128,286 123,295
+    C 119,302 130,311 138,322
+    C 144,330 158,340 174,347
+    C 184,351 200,354 200,354
+    L 200,340
+    C 188,340 175,337 168,329
+    C 161,320 161,306 164,294
+    C 167,281 172,266 170,252
+    C 168,238 174,226 178,218
+    C 181,212 183,207 182,204 Z
+  "/>
+
+  <!-- ─── RIGHT FACE — mirror of left ───
+       Nose tip protrudes far right at ~x=288. -->
+  <path fill="#7C5420" d="
+    M 218,204
+    C 228,202 245,210 252,220
+    C 257,227 260,234 256,242
+    C 252,250 254,257 285,270
+    C 292,278 272,286 277,295
+    C 281,302 270,311 262,322
+    C 256,330 242,340 226,347
+    C 216,351 200,354 200,354
+    L 200,340
+    C 212,340 225,337 232,329
+    C 239,320 239,306 236,294
+    C 233,281 228,266 230,252
+    C 232,238 226,226 222,218
+    C 219,212 217,207 218,204 Z
+  "/>
+
+  <!-- White text — playful rounded font -->
+  <text x="200" y="108"
+    text-anchor="middle"
+    font-family="'Fredoka One','Arial Rounded MT Bold',Nunito,sans-serif"
+    font-size="36" fill="#FFFFFF" letter-spacing="2">The</text>
+  <text x="200" y="154"
+    text-anchor="middle"
+    font-family="'Fredoka One','Arial Rounded MT Bold',Nunito,sans-serif"
+    font-size="50" fill="#FFFFFF" letter-spacing="1">Curl</text>
+  <text x="200" y="198"
+    text-anchor="middle"
+    font-family="'Fredoka One','Arial Rounded MT Bold',Nunito,sans-serif"
+    font-size="44" fill="#FFFFFF" letter-spacing="1">Project</text>
+
+  <!-- Accent dot at center where faces meet -->
+  <ellipse cx="200" cy="352" rx="5" ry="4" fill="#E8C87A" opacity="0.55"/>
+</svg>
