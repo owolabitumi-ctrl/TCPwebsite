@@ -73,14 +73,11 @@ document.querySelectorAll('.radio-option').forEach(opt => {
   });
 });
 
-// Form submit placeholder
+// Form submit — let Formspree handle it, show loading state on button
 document.querySelectorAll('form.tcp-form').forEach(form => {
-  form.addEventListener('submit', e => {
-    e.preventDefault();
+  form.addEventListener('submit', () => {
     const btn = form.querySelector('[type=submit]');
-    const orig = btn.textContent;
-    btn.textContent = '✓ Submitted!';
+    btn.textContent = 'Sending...';
     btn.disabled = true;
-    setTimeout(() => { btn.textContent = orig; btn.disabled = false; }, 3000);
   });
 });
