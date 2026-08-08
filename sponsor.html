@@ -23,7 +23,7 @@
   <nav class="nav scrolled" id="nav">
     <div class="nav-inner">
       <a href="index.html" class="nav-logo">
-        <img src="new%20media/logo.png" alt="The Curl Project, Inc. logo">
+        <img src="assets/media/tcp-logo.png" alt="The Curl Project, Inc. logo">
         <div class="nav-logo-text">The Curl<br>Project</div>
       </a>
       <ul class="nav-links">
@@ -45,13 +45,13 @@
   <div class="page-hero" style="background:linear-gradient(135deg,var(--terra) 0%,var(--brown) 100%)">
     <div class="container">
       <div class="page-sys">
-        <span>TCP // ARCHIVE</span><span class="sep">//</span>
-        <span>DOC-003</span><span class="sep">//</span>
-        <span>SPONSORSHIP PROGRAM</span>
+        <span>THE CURL PROJECT</span><span class="sep">//</span>
+        <span>PARTNERSHIP</span><span class="sep">//</span>
+        <span>SPONSORSHIP AND GIVING PROGRAM</span>
       </div>
       <p class="overline">Invest in Community</p>
       <h1>Sponsor The Curl Project, Inc.</h1>
-      <p class="lead">Your support directly funds free styling sessions, hair care supplies, and expanded access for Black children across Metro Atlanta.</p>
+      <p class="lead">Your support directly funds free styling sessions, hair care supplies, and expanded access for Black children, starting in Metro Atlanta and growing.</p>
     </div>
   </div>
 
@@ -88,7 +88,7 @@
           <div class="impact-desc">Sponsors five children in one month</div>
         </div>
         <div class="impact-item">
-          <div class="impact-amt">$1,100</div>
+          <div class="impact-amt">$2,500</div>
           <div class="impact-desc">Keeps TCP running for an entire month</div>
         </div>
       </div>
@@ -117,11 +117,48 @@
     </div>
   </section>
 
+  <!-- Ways to Give -->
+  <section style="background:var(--cream)">
+    <div class="container">
+      <div class="section-head fade-up">
+        <div class="ref-label" style="justify-content:center">REF: 03 — WAYS TO GIVE</div>
+        <p class="overline">Two Ways to Give</p>
+        <h2>Sponsor or Donate</h2>
+        <p>Whether you represent a brand or you are giving individually, there is a simple way to support our mission.</p>
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:24px" class="fade-up">
+        <div style="background:var(--white);border-radius:24px;padding:40px;box-shadow:var(--sh)">
+          <p class="overline" style="margin-bottom:10px">For Brands &amp; Organizations</p>
+          <h3 style="margin-bottom:14px">Become a Sponsor</h3>
+          <p style="margin-bottom:24px">Businesses and organizations can fund sessions, donate products, or partner on community events. Fill out the contribution form below and our team will follow up with sponsorship details.</p>
+          <a href="#donate-form" class="btn btn-brown btn-sm">Fill Out Sponsor Form ↓</a>
+        </div>
+        <div class="qr-card">
+          <p class="overline" style="margin-bottom:10px">For Individuals</p>
+          <h3 style="margin-bottom:14px">Make a Quick Donation</h3>
+          <img src="assets/media/donation-qr.png" alt="Scan to pay The Curl Project, Inc. via Zelle" style="width:180px;height:auto;margin:0 auto 16px;border-radius:12px;display:block">
+          <p style="font-size:.88rem">Scan to give any amount in seconds via Zelle. Sponsorship payment details (for brands) differ from this, this code is for individual gifts only.</p>
+        </div>
+      </div>
+
+      <!-- Honorary Donor Program -->
+      <div class="fade-up" style="margin-top:24px;background:var(--brown);border-radius:24px;padding:44px 40px">
+        <p class="overline" style="color:var(--gold);margin-bottom:10px">Recognition</p>
+        <h3 style="color:#fff;margin-bottom:14px">Become an Honorary Donor</h3>
+        <p style="color:rgba(255,255,255,.82);max-width:640px;margin-bottom:24px">Donors who give $2,500 or more, a full month of TCP's operations, are recognized as Honorary Donors. Your name (or your organization's) will be added to our donor wall in gratitude for making a month of free sessions possible.</p>
+        <p class="overline" style="color:var(--gold);margin-bottom:14px;font-size:.65rem">Our Honorary Donors</p>
+        <div class="donor-wall">
+          <span class="donor-chip" style="background:rgba(255,255,255,.12);color:#fff">Be our first honorary donor →</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- Donate Form -->
   <section id="donate-form" class="form-section" style="background:var(--cream-dark);padding:80px 0 100px">
     <div class="container--sm">
       <div class="section-head fade-up" style="margin-bottom:48px">
-        <div class="ref-label" style="justify-content:center">REF: 03 — MAKE A CONTRIBUTION</div>
+        <div class="ref-label" style="justify-content:center">REF: 04 — MAKE A CONTRIBUTION</div>
         <p class="overline">Make a Contribution</p>
         <h2>Support The Curl Project, Inc.</h2>
         <p>Fill out the form and we will follow up with payment details within 48 hours. All contributions are tax deductible.</p>
@@ -134,7 +171,7 @@
             <div class="don-opt" onclick="selDon(this,'$105')"><div class="don-amt">$105</div><div class="don-desc">One complete appointment</div></div>
             <div class="don-opt" onclick="selDon(this,'$250')"><div class="don-amt">$250</div><div class="don-desc">Two appointments and supplies</div></div>
             <div class="don-opt" onclick="selDon(this,'$525')"><div class="don-amt">$525</div><div class="don-desc">Five children served</div></div>
-            <div class="don-opt" onclick="selDon(this,'$1046')"><div class="don-amt">$1,100</div><div class="don-desc">Full month of service</div></div>
+            <div class="don-opt" onclick="selDon(this,'$2500')"><div class="don-amt">$2,500</div><div class="don-desc">Full month · Honorary Donor</div></div>
             <div class="don-opt" id="customOpt" onclick="selDon(this,'custom')"><div class="don-amt" style="font-size:1.4rem">Custom</div><div class="don-desc">Any amount helps</div></div>
           </div>
           <input type="hidden" id="selectedAmt" name="donation_amount">
@@ -162,7 +199,7 @@
   <!-- Final CTA -->
   <div class="cta-block">
     <div class="container" style="position:relative;z-index:1;text-align:center">
-      <div class="ref-label" style="justify-content:center;margin-bottom:28px">REF: 04 — GET IN TOUCH</div>
+      <div class="ref-label" style="justify-content:center;margin-bottom:28px">REF: 05 — GET IN TOUCH</div>
       <p class="overline" style="color:var(--gold)">Questions?</p>
       <h2>Let's Talk Partnership</h2>
       <p>Have questions about sponsoring or want to discuss a custom contribution? We would love to connect.</p>
@@ -175,10 +212,10 @@
   <footer>
     <div class="container">
       <div class="foot-grid">
-        <div class="foot-brand"><div style="display:flex;align-items:center;gap:12px;margin-bottom:4px"><img src="new%20media/logo.png" alt="Logo" style="width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.1)"><div class="nav-logo-text">The Curl Project, Inc.</div></div><p>Free natural hair styling and education for Black children ages 5 to 13 throughout Metro Atlanta.</p></div>
+        <div class="foot-brand"><div style="display:flex;align-items:center;gap:12px;margin-bottom:4px"><img src="assets/media/tcp-logo.png" alt="Logo" style="width:40px;height:40px;object-fit:contain"><div class="nav-logo-text">The Curl Project, Inc.</div></div><p>Free natural hair styling and education for Black children ages 5 to 13, starting in Metro Atlanta.</p></div>
         <div class="foot-col"><h5>Organization</h5><ul><li><a href="about.html">About Us</a></li><li><a href="about.html#mission">Our Mission</a></li><li><a href="about.html#tumi">Meet Tumi</a></li><li><a href="contact.html">Contact</a></li></ul></div>
         <div class="foot-col"><h5>Get Involved</h5><ul><li><a href="book.html">Book an Appointment</a></li><li><a href="volunteer.html">Join Our Team</a></li><li><a href="sponsor.html">Sponsor Us</a></li></ul></div>
-        <div class="foot-col"><h5>Connect</h5><ul><li><a href="https://www.instagram.com/the.curlproject" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.tiktok.com/@the.curlproject" target="_blank" rel="noopener">TikTok</a></li><li><a href="mailto:owolabitumi@gmail.com">owolabitumi@gmail.com</a></li></ul></div>
+        <div class="foot-col"><h5>Connect</h5><ul><li><a href="https://www.instagram.com/the.curlproject" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.tiktok.com/@the.curlproject" target="_blank" rel="noopener">TikTok</a></li><li><a href="mailto:info@thecurlproject.org">info@thecurlproject.org</a></li></ul></div>
       </div>
       <div class="foot-bottom"><p>© 2025 The Curl Project, Inc. · All rights reserved · Atlanta, Georgia</p><p>501(c)(3) Nonprofit Organization</p></div>
     </div>
